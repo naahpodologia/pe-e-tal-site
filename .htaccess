@@ -1,0 +1,6 @@
+# Pré-visualização da Pé & Tal: independente das regras do naah.com.br
+RewriteEngine Off
+DirectoryIndex index.html
+<IfModule mod_headers.c>
+Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>
