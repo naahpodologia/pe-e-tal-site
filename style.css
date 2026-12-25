@@ -173,7 +173,7 @@ a.mapa span{position:absolute;left:16px;bottom:16px;background:#fff;color:var(--
  .barra-end,.barra-mapa{display:none}
  .barra-in{gap:10px}.barra .btn{flex:1;min-width:0;font-size:15px;padding:10px 8px}
  .tabela{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:12px 18px;border-bottom:1px solid var(--borda)}.stack td{border:0;padding:2px 0}
- .stack td:nth-child(2)::before{content:"Pix ou dinheiro: ";color:var(--cinza);font-weight:400}
+ .stack td:nth-child(2)::before{content:"Desconto no Pix ou dinheiro: ";color:var(--cinza);font-weight:400}
  .stack td:nth-child(3)::before{content:"Cartão: ";color:var(--cinza);font-weight:400}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
