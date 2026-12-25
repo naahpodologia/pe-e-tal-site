@@ -59,7 +59,8 @@ a.tema:hover{box-shadow:0 10px 28px rgba(29,59,59,.10);color:var(--ink)}
 .mais{font-weight:600;white-space:nowrap}
 .precos{border-top:1px solid var(--borda);padding-top:12px;display:grid;gap:4px}
 .pl{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14px}
-.pl b{font-size:19px;color:var(--v);font-weight:700}
+.pl span{min-width:0}
+.pl b{font-size:19px;color:var(--v);font-weight:700;white-space:nowrap;flex:none}
 .sv .btn{margin-top:10px;align-self:flex-start;font-size:15px;min-height:44px;padding:10px 22px}
 .carrossel{position:relative}
 .car-nav{display:flex;justify-content:flex-end;gap:10px;margin:-64px 0 20px}
