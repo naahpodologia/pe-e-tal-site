@@ -1,3 +1,4 @@
+@charset "UTF-8";
 :root{color-scheme:light;--t:#1f7f7d;--t2:#17605e;--v:#a34150;--v2:#7d2f3b;--claro:#f3f9f9;--ink:#1d3b3b;--cinza:#4b6161;--branco:#fff;--borda:#cfe3e3}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:90px}
