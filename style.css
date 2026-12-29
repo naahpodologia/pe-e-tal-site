@@ -179,4 +179,6 @@ a.mapa span{position:absolute;left:16px;bottom:16px;background:#fff;color:var(--
  .stack td.unico::before{content:none}
  .stack td:nth-child(3)::before{content:"Cartão: ";color:var(--cinza);font-weight:400}
 }
+.fora{margin:16px 0 0;font-size:15px;opacity:.95}.fora a{color:#fff;font-weight:600}.cta .fora{margin-top:16px}.fora+.hero-info{margin-top:8px}
+@media(min-width:1001px){.trilho.curto{overflow:visible}.trilho.curto>.sv{flex:1 1 0}.carrossel:has(.curto) .car-nav{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
