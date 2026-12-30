@@ -10,7 +10,13 @@ Arquivos estáticos (HTML, CSS e imagens). A origem é este repositório: editar
 - O laser é apresentado como complemento do tratamento. Diagnóstico e remédio são com o dermatologista.
 - Ao mudar o `style.css`, trocar o número depois de `style.css?v=` em todas as páginas.
 
+## Confirmado em 30/12/2026
+Avaliação gratuita na primeira visita, com agendamento. 20 anos na região. Equipe com formação técnica e especialização em pé diabético (sem nomes no site). Autoclave, embalagem aberta na frente do cliente, descartáveis de uso único e sala individual. Garantia de 1 semana. Sem parcelamento.
+
 ## Antes de tirar do modo oculto
-- Confirmar com a clínica: avaliação gratuita, biossegurança, equipe, laser, órtese, crianças, parcelamento e dados da empresa.
-- Trocar as fotos provisórias, tiradas do Instagram da clínica.
+- Preço da sessão avulsa de laser no cartão.
+- Contraindicações do laser: conferir no manual do aparelho. O site pede para avisar em caso de gravidez, câncer, epilepsia, pouca sensibilidade nos pés e remédio que deixa a pele sensível à luz.
+- Bairros atendidos em casa.
+- Razão social, CNPJ e e-mail na política de privacidade.
+- Fotos próprias no lugar das provisórias, tiradas do Instagram da clínica.
 - Depoimentos: só reais e autorizados.
